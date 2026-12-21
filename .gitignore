@@ -1,0 +1,44 @@
+# ===== Keil MDK-ARM 构建产物 =====
+# Keil 的输出目录（Objects / Listings / *.axf / *.hex / *.map 等都在这里）
+MDK-ARM/AMI_project/
+
+# 编译/链接中间产物（保险起见按扩展名再兜一层）
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.crf
+*.dep
+*.o
+*.d
+*.lst
+*.iex
+*.htm
+*.build_log.htm
+*.plg
+*.bak
+*.uvguix.*
+JLinkLog.txt
+*.scvd
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Python / 临时文件 =====
+__pycache__/
+*.py[cod]
+~$*
+*.tmp
+*.log
+
+# ===== 发布精简（2026-12-21）=====
+# CMSIS/DSP 当前工程未引用，体积约 164 MB，不纳入源码仓库
+Drivers/CMSIS/DSP/
+# Keil 本机用户选项（不属于工程公共配置）
+*.uvoptx
+MDK-ARM/rebuild_log.txt
